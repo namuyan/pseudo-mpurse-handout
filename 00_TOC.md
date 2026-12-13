@@ -4,6 +4,8 @@ permalink: /
 
 # Monakeys 使い方ガイド
 
+![ogp-1200](images/ogp-1200.jpg)
+
 Monakeys（モナキーズ）は、スマートフォンやパソコンのブラウザで使えるモナコイン用の鍵アプリ（ウォレット）です。
 ストアから消えてしまったモバイル版 Mpurse の代わりとして、MONA・モナパーティ（Monaparty）のアセットの送受信と、サイトへのログイン（PKA: PublicKey Authentication）ができます。
 
